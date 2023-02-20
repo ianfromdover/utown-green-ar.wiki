@@ -50,7 +50,7 @@ nice to have:
 ### Backend
 - [ ] Implement VPS Localisation for balloons and hearth to be at their correct locations
 - [ ] Implement networking: allow people to join a shared scene
-- [ ] Find a way to detect night time and sun direction
+- [ ] Find a way to detect night time and sun direction. if too hard / expensive, find a good way to cheat this
 
 ### Testing
 - [ ] (3 Mar) Test Android VPS on site (Ian)
