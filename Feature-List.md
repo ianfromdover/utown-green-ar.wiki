@@ -10,13 +10,20 @@
 
 # Feature List
 ### Art (ian)
+bugs:
+- [ ] fix sparkler to the camera (make collisions into triggers)
+features:
 - [x] Implement sparkler, hearth, balloon spawning models and particle effects
-- [ ] make sparkler burn out (the spark moves, extinguishes, and produces smoke)
+- [ ] make sparkler burn out (the spark moves, extinguishes)
 - [ ] add sparkler sounds
-- [ ] make sparkler relight on colliding with hearth
-- [ ] make sparkler relight on colliding with other sparklers
-- [ ] make balloons fall down and deflate
-- [ ] make sparkler burning out trigger local balloon falling down
+- [ ] make balloons deflate, fall down, collide and rest on floor, new ones stop growing
+burning out triggers these:
+- [ ] start smoke particles
+- [ ] (local) all balloons falling down
+- [ ] add desaturation filter (excluding fire, depending on hardness to implement)
+make these things relight the sparkler:
+- [ ] hearth
+- [ ] other sparklers
 
 ### UI
 - [ ] Design User Flow and all screens
