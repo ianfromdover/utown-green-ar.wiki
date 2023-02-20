@@ -2,6 +2,7 @@
 - create something to wind down to after a long day of work
 - let viewers experience some aspects of a sense of belonging
 - encourage viewers to view with their friends
+- [See more on the event page](https://cfa.nus.edu.sg/naf2023/event/be-longing/)
 
 # Technical Goals
 - not laggy experience
