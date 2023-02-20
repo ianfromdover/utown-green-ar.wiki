@@ -54,4 +54,5 @@ nice to have:
 
 ### Testing
 - [ ] (3 Mar) Test Android VPS on site (Ian)
-- [ ] Test iOS VPS on site
+- [ ] (14 Mar) Test iOS VPS on site
+21st March opening day
