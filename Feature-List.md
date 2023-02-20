@@ -37,5 +37,5 @@ make these things relight the sparkler:
 - [ ] Implement networking: allow people to join a shared scene
 
 ### Testing
-- [ ] Test Android VPS on site
+- [ ] (3 Mar) Test Android VPS on site (Ian)
 - [ ] Test iOS VPS on site
