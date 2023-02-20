@@ -19,5 +19,10 @@
 ### UI
 - [ ] Design User Flow and all screens
 - [ ] Implement Start Menu
+- [ ] Implement (skippable) pages of still-image tutorial
 - [ ] Implement VPS Localisation Guide
-- [ ] Implement 
+- [ ] Implement Pause Menu
+
+### Backend
+- [ ] Implement VPS Localisation for balloons and hearth to be at their correct locations
+- [ ] Implement networking: allow people to join a shared scene
