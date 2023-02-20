@@ -16,6 +16,7 @@
 - [ ] make sparkler burn out (the spark moves, dimmer lights, smaller size, extinguishes)
 - [ ] add sparkler sounds
 - [ ] make balloons deflate, fall down, turn on collision and rest on floor, new ones stop growing
+- [ ] as viewers increase, balloon emission increases
 
 burning out makes these things happen:
 - [ ] start smoke particles
