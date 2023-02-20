@@ -9,12 +9,14 @@
 - reasonable app size
 
 # Feature List
-### Art
+### Art (ian)
 - [x] Implement sparkler, hearth, balloon spawning models and particle effects
 - [ ] make sparkler burn out (the spark moves, extinguishes, and produces smoke)
 - [ ] add sparkler sounds
 - [ ] make sparkler relight on colliding with hearth
 - [ ] make sparkler relight on colliding with other sparklers
+- [ ] make balloons fall down and deflate
+- [ ] make sparkler burning out trigger local balloon falling down
 
 ### UI
 - [ ] Design User Flow and all screens
@@ -26,3 +28,7 @@
 ### Backend
 - [ ] Implement VPS Localisation for balloons and hearth to be at their correct locations
 - [ ] Implement networking: allow people to join a shared scene
+
+### Testing
+- [ ] Test Android VPS on site
+- [ ] Test iOS VPS on site
