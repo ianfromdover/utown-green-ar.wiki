@@ -51,26 +51,9 @@ nice to have:
 
 ### Backend
 - [ ] Implement VPS Localisation for balloons and hearth to be at their correct locations
-  - [ ] Research and select a suitable VPS library or API to use
-  - [ ] Integrate the selected VPS library or API into the application
-  - [ ] Define the geographic coordinates for each balloon and hearth location
-  - [ ] Implement the logic to retrieve the VPS location of the user's device
-  - [ ] Calculate the distance between the user's device and the balloon/hearth locations using VPS data
-  - [ ] Position the balloons and hearth at their correct locations relative to the user's device
+- #6
 - [ ] Implement networking: allow people to join a shared scene
-  - [ ] Define the protocol and architecture for the networking system
-  - [ ] Create a server to manage the network connections and scene state
-  - [ ] Implement the client-side networking code to connect to the server and exchange data
-  - [ ] Implement synchronization of the scene state between clients
-  - [ ] Implement user authentication and access control to ensure only authorized users can join the scene
-  - [ ] Handle disconnections and errors gracefully
 - [ ] Find a way to detect night time and sun direction. if too hard / expensive, find a good way to cheat this
-  - [ ] Research and select suitable libraries, APIs or data sources to use for detecting night time and sun direction
-  - [ ] Integrate the selected library or API into the application
-  - [ ] Implement the logic to retrieve the current time and location of the user's device
-  - [ ] Calculate the position of the sun based on the time and location data
-  - [ ] Determine whether it is currently day or night based on the sun position and time data
-  - [ ] If it is too difficult or expensive to detect night time and sun direction accurately, implement a cheat method such as allowing the user to manually set the time of day or sun position in the scene.
 
 ### Testing
 - [ ] (3 Mar) Test Android VPS on site (Ian)
